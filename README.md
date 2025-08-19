@@ -16,6 +16,8 @@ Um programa em C# console application para registrar bandas, avaliá-las e consu
 - Plataforma: .NET 9.0
 
 # Como Executar
+Certifique-se que tenha .NET SDK instalado.
+
 Clone este repositório:
 ```
 git clone https://github.com/seu-usuario/screensound.git
@@ -24,6 +26,5 @@ cd screensound
 
 Compile e rode o projeto:
 ```
-dotnet build
 dotnet run
 ```
