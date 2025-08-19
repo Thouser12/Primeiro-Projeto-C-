@@ -17,11 +17,13 @@ Um programa em C# console application para registrar bandas, avaliá-las e consu
 
 # Como Executar
 Clone este repositório:
-
+```
 git clone https://github.com/seu-usuario/screensound.git
 cd screensound
-
+```
 
 Compile e rode o projeto:
-
+```
+dotnet build
 dotnet run
+```
